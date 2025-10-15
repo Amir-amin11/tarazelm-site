@@ -1,0 +1,19 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "posts"
+    label: "پست‌ها"
+    folder: "_posts"
+    create: true
+    fields:
+      - { label: "عنوان", name: "title", widget: "string" }
+      - { label: "تاریخ", name: "date", widget: "datetime" }
+      - { label: "متن پست", name: "body", widget: "markdown" }
+      - { label: "تصویر بنر دوره", name: "banner", widget: "image" }
+      - { label: "قیمت دوره", name: "price", widget: "string" }
+      - { label: "توضیحات کوتاه", name: "short_description", widget: "string" }

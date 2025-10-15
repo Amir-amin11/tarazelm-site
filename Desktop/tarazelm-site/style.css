@@ -1,0 +1,87 @@
+/* General Styles */
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: #f5f7fb;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2,
+h3 {
+    color: #1e3a8a;
+}
+
+/* Header */
+header {
+    background: #0a1f44;
+    color: white;
+    padding: 20px 50px;
+}
+
+header img {
+    height: 60px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Courses Grid */
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.course-card {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.course-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.course-card .title {
+    background: #1e3a8a;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.course-card .more {
+    background: #1e3a8a;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+/* Sidebar */
+aside.sidebar {
+    width: 250px;
+    position: sticky;
+    top: 100px;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
